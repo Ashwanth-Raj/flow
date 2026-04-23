@@ -1,0 +1,17 @@
+[[extensions]]
+name = "update-customer-tier"
+handle = "update-customer-tier"
+type = "flow_action"
+uid = "2cf82394-2f45-2a38-95de-0335e8986e0503cbd04b"
+description = "Your description"
+runtime_url = "https://leads-gathering-laura-charter.trycloudflare.com/api/flow/update-tier"
+
+[settings]
+
+
+  [[settings.fields]]
+  type = "single_line_text_field"
+  key = "your-field-key"
+  name = "Display name"
+  description = "A description of my field"
+  required = false

@@ -1,0 +1,17 @@
+[[extensions]]
+name = "customer-tier-rebuild"
+handle = "customer-tier-rebuild"
+type = "flow_action"
+uid = "09ae62fb-7488-9a96-0fdc-a57677494a8da8557344"
+description = "Your description"
+runtime_url = "https://leads-gathering-laura-charter.trycloudflare.com/api/flow/store-tier"
+
+[settings]
+
+
+  [[settings.fields]]
+  type = "single_line_text_field"
+  key = "your-field-key"
+  name = "Display name"
+  description = "A description of my field"
+  required = false

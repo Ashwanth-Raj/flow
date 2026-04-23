@@ -1,0 +1,20 @@
+[[extensions]]
+name = "set-customer-tier"
+handle = "set-customer-tier"
+type = "flow_action"
+uid = "2042e032-b35f-fa0f-8ecf-06216fd479059424e8b8"
+description = "Your description"
+runtime_url = "https://subsidiaries-perfectly-reservations-engineers.trycloudflare.com/api/flow/set-tier"
+
+schema = "./schema.graphql"
+return_type_ref = "CustomerTier"
+
+[settings]
+
+
+[[settings.fields]]
+type = "single_line_text_field"
+key = "customer_id"
+name = "Customer ID"
+description = "Shopify customer GID"
+required = true

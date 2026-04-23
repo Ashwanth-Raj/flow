@@ -1,0 +1,9 @@
+"Represents a customer tier result"
+type CustomerTier {
+  "Shopify Customer GID"
+  customer_id: ID!
+  "Current tier of the customer"
+  current_tier: String!
+  "Updated tier of the customer"
+  updated_tier: String!
+}
